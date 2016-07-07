@@ -8,7 +8,8 @@ See the [demos](https://github.com/DusanDimitric/value-slider/tree/master/demos)
 ```javascript
 var options = {
 	element: $('value-slider'), // The <input> element around which to create the widget.
-	value: 100, 			// Value of the widget or value of the right handle if it's a range slider.
+	value: 100, 			/* Value of the widget or value of the right handle if it's a range slider. 
+							   You can also specify widget's value as the <input> element's argument (<input value="30" for example). */
 	minValue: 50, 			// Widget's minimum value (the default is 0).
 	maxValue: 300, 			// Widget's maximum value (the default is 100).
 	step: 10,  				/* Widget's value step (the defualt is 1).
